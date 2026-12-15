@@ -1,0 +1,33 @@
+schema_version = "1.0.0"
+
+id = "reflection_painter"
+version = "1.0.0"
+name = "Reflection Painter"
+tagline = "Click a product to place the softbox card for that highlight"
+maintainer = "Brandon Gutowski"
+type = "add-on"
+
+tags = ["Lighting", "Render"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Brandon Gutowski"]
+
+[build]
+# Only the add-on's .py files and this manifest ship. tests/test_static.py checks the zip.
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "/.git/",
+  "tests/",
+  "*.zip",
+  "*.png",
+  "*.jpg",
+  "*.blend",
+  "*.blend1",
+  "*.json",
+  "*.log",
+  "*.md",
+  ".DS_Store",
+]
